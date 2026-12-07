@@ -1,10 +1,8 @@
 # Project Rules
 
-- Always use pnpm as package manager.
-- Do not start or stop dev servers; the user has their own.
-- Do not add excessive comments.
+- Comment only where the code can't explain itself (a non-obvious why, a workaround, an external constraint); don't narrate what the code does.
 - React Compiler is enabled; don't add useMemo/useCallback/memo in new code.
-- Prefer Tailwind presets over arbitrary values or custom CSS.
+- Prefer Tailwind's built-in utilities and the theme tokens in `src/styles.css` (`@theme`) over arbitrary values or custom CSS; `pnpm lint` flags non-canonical classes.
 - Enforce auth server-side via `authedQuery`/`authedMutation` (`convex/functions.ts`) or `getAuthUserId`; client route guards are UX only, not security.
 
 ## Heavy lifting — use Convex components
